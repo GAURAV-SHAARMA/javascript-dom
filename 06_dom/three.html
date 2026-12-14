@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | CHai or code</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+
+</body>
+
+<script>
+    // creation of element 
+    const div = document.createElement('div')
+    console.log(div);
+    div.className = "main"
+    div.id = Math.round(Math.random()*10 + 1)
+    div.setAttribute("title" , "generated title") //(key , value)
+    
+    div.style.backgroundColor="green"
+    div.style.padding="12px"
+    // div.innerHTML = "Chai or code" // it overwrites therefore use setattribute or createTextNOde preferably
+
+    const addtext = document.createTextNode("Chai or code")
+    div.appendChild(addtext) // insert the text inside the div
+
+    // now attaching to the web page
+    document.body.appendChild(div) 
+
+</script>
+
+</html>

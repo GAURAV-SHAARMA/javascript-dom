@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Learning</title>
+    <style>
+        .bg-black{
+            background-color :#212121;
+            color: #fff;
+        }
+    </style>
+        
+</head>
+<body class = "bg-black">
+    <div>
+        <h1 id = "title" class="heading">DOM Learning <span style="display: none;">test text</span></h1>
+
+        <h2>lorem ipsem dolor sit.</h2>
+        <h2>lorem ipsem dolor sit.</h2>
+        <h2>lorem ipsem dolor sit.
+
+        </h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <input type="password" placeholder="password">
+
+        <ul>
+            <li class="List-item">one</li>
+            <li class="List-item">Two</li>
+            <li class="List-item">Three</li>
+            <li class="List-item">Four</li>
+         
+        </ul>
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+<!-- 
+﻿
+document.getElementById("title")
+document.getElementById("title").id
+'title'
+document.getElementById("title").class
+undefined
+document.getElementById("title").classname
+undefined
+document.getElementById("title").className
+'heading'
+document.getElementById("title").getAttribute
+ƒ getAttribute() { [native code] }
+document.getElementById("title").getAttribute()
+VM219:1 Uncaught TypeError: Failed to execute 'getAttribute' on 'Element': 1 argument required, but only 0 present.
+    at <anonymous>:1:34
+document.getElementById("title").getAttribute('id')
+'title'
+document.getElementById("title").getAttribute('class')
+'heading'
+
+document.getElementById("title").setAttribute('class' , 'test')
+
+-->
+
+
+
+<!-- const title = document.getElementById("title")
+undefined
+title
+<h1 id=​"title" class=​"test" style=​"background-color:​ green;​ padding:​ 15px;​ border-radius:​ 15px;​">​DOM Learning​</h1>​
+title.style.backgroundColor="green"
+'green'
+title.style.padding=15px
+VM608:1 Uncaught SyntaxError: Invalid or unexpected token (at VM608:1:21)
+title.style.padding="15px"
+'15px'
+title.style.borderRadius="15px"
+'15px' -->
+
+
+
+<!-- title.innerText
+'DOM Learning'
+title.innerContent
+undefined
+title.textContent
+'DOM Learning test text'
+
+title.innerHTML
+'DOM Learning <span style="display: none;">test text</span>'-->
+
+<!-- document.querySelector('input[type="password"]') -->
+<!-- <input type=​"password" placeholder=​"password">​ -->
+
+ 
+
+
+<!-- document.querySelector('ul')
+<ul>​…​</ul>​
+const myul = document.querySelector('ul')
+undefined
+myul.querySelector('li')
+<li style=​"background-color:​ green;​ padding:​ 10px;​">​…​</li>​
+const turn green = myul.querySelector('li')
+VM1488:1 Uncaught SyntaxError: Missing initializer in const declaration (at VM1488:1:7)
+const turngreen = myul.querySelector('li')
+undefined
+turngreen.style.backgroundColor="green"
+'green'
+turngreen.style.padding="10px"
+'10px'
+turngreen.innerHTML
+'one'
+turngreen.innerHTML="five"
+'five' -->
+
+
+
+
+<!-- document.querySelectorAll('li')
+NodeList(4) [li, li, li, li]
+temp liList = document.querySelectorAll('li')
+VM1804:1 Uncaught SyntaxError: Unexpected identifier 'liList' (at VM1804:1:6)
+const templiList = document.querySelectorAll('li')
+undefined
+templiList
+NodeList(4) [li, li, li, li]
+0
+: 
+li
+1
+: 
+li
+2
+: 
+li
+3
+: 
+li
+length
+: 
+4
+[[Prototype]]
+: 
+NodeList 
+
+templiList.forEach(function (l) {
+    l.style.backgroundColor="green"
+})
+    -->
+
+
+
+
+
+<!-- empliList.style.color ="green"\
+VM1955:1 Uncaught SyntaxError: Invalid or unexpected token (at VM1955:1:32)
+const templiList = document.querySelectorAll('li')
+undefined
+templiList[0].style.color ="green"
+'green'
+const myH1 = document.querySelectorAll('h1')
+undefined
+myh1
+VM2120:1 Uncaught ReferenceError: myh1 is not defined
+    at <anonymous>:1:1
+myH1
+NodeList [h1#title.heading]
+myH1.style.color="green"
+VM2206:1 Uncaught TypeError: Cannot set properties of undefined (setting 'color')
+    at <anonymous>:1:17
+myH1[0].style.color="green"
+'green' -->
+
+
+
+
+
+
+<!-- here we need to change the HtmlCollection into the Array for using the differnt type of functions 
+  -->
+<!-- tempclassList.foreach(function (li) {
+    console.log(li)
+})
+VM2741:1 Uncaught TypeError: tempclassList.foreach is not a function
+    at <anonymous>:1:15
+
+const myconvertedAray = Array.from(tempclassList)
+undefined
+
+myconvertedAray
+(4) [li.List-item, li.List-item, li.List-item, li.List-item]
+
+myconvertedAray.forEach(function (li) {
+    li.style.color="orange"
+    
+}) -->
