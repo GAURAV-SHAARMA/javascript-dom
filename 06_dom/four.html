@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai or code</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+    <ul class="language">
+        <li>Javascript</li>
+    </ul>
+
+</body>
+<script>
+    function addlanguage(langName){
+        const li = document.createElement('li')
+        li.innerHTML = `${langName}` // now it is traversing the entire tree everytime
+        document.querySelector('.language').appendChild(li)
+    } 
+
+    addlanguage("python")
+    addlanguage("java")
+    addlanguage("typescript")
+
+    function addOptiLanguage(langName){
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(langName))
+         // here baar baar pura tree traverse nhi ho raha hai
+        document.querySelector('.language').appendChild(li)
+    }
+   
+    addOptiLanguage("golang")
+
+    // editing the values 
+
+    const secondlang = document.querySelector('li:nth-child(2)') // li ka 2nd child using nth child
+    // secondlang.innerHTML ="MOJO"
+    const newli = document.createElement('li')
+    newli.textContent = "Mojo"
+    secondlang.replaceWith(newli)
+
+
+    // one more editing 
+
+    const firstlang = document.querySelector('li:first-child')
+    firstlang.outerHTML='<li>typescript</li>'
+
+
+    // remove 
+
+    const lastlang = document.querySelector('li:last-child')
+    lastlang.remove()
+
+</script>
+</html>
