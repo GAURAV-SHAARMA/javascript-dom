@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#wrapper {
+    width: 90%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    padding: 35px 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #ffb347;
+}
+
+p {
+    font-size: 15px;
+    color: #d1d5db;
+    line-height: 1.7;
+}
+
+.form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#guess {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.guessField {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #64748b;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    outline: none;
+}
+
+.guessField:focus {
+    border-color: #ffb347;
+}
+
+.guessSubmit {
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ffb347, #ff7e5f);
+    color: #141e30;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guessSubmit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 179, 71, 0.3);
+}
+
+.resultParas {
+    margin-top: 25px;
+    padding: 18px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+}
+
+.resultParas p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.guesses {
+    color: #ffb347;
+    font-weight: bold;
+}
+
+.lastResult {
+    color: #ffb347;
+    font-weight: bold;
+}
+
+.lowOrHi {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #ffb347;
+    font-size: 16px;
+}
