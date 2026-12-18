@@ -9,7 +9,7 @@ const startOver = document.querySelector('.resultParas')
 
 const p = document.createElement('p')
 
-/// array we store user submitted values and will show to user complete array and also will show number of attempts
+/// array we store user  submitted values and will show to user complete array and also will show number of attempts
 let prevGuess = []
 let numGuess = 1
 
